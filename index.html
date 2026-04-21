@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BigChange × W &amp; S Christie Roofing — Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--bc-dark:#1a1f36;--bc-blue:#0066FF;--bc-blue-light:#3d8bfd;--bc-cyan:#00C2CB;--bc-green:#00C853;--bc-orange:#FF6D00;--bc-red:#FF3D57;--bc-white:#fff;--bc-gray-50:#f7f8fc;--bc-gray-100:#eef0f6;--bc-gray-200:#d8dce8;--bc-gray-400:#9298b0;--bc-gray-600:#5c6180;--bc-gray-800:#2d3250;--bc-radius:16px;--bc-shadow:0 4px 24px rgba(0,0,0,.06);--bc-shadow-lg:0 12px 48px rgba(0,0,0,.1)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bc-gray-50);color:var(--bc-gray-800);line-height:1.65;-webkit-font-smoothing:antialiased}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--bc-gray-100);transition:box-shadow .3s}.nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.06)}.nav-inner{max-width:1140px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between}.nav-logo img{height:32px}.nav-links{display:flex;gap:28px}.nav-links a{font-size:13px;font-weight:600;color:var(--bc-gray-600);text-decoration:none;transition:color .2s}.nav-links a:hover{color:var(--bc-blue)}
+.hero{position:relative;min-height:520px;background:linear-gradient(135deg,var(--bc-dark) 0%,#0d1b3e 40%,#0a2e5c 100%);display:flex;align-items:center;justify-content:center;padding:140px 32px 80px;overflow:hidden}.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(0,194,203,.15) 0%,transparent 50%),radial-gradient(circle at 80% 20%,rgba(0,102,255,.12) 0%,transparent 50%)}.hero-grid{position:absolute;inset:0;opacity:.04;background-image:linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px);background-size:60px 60px}.hero-content{position:relative;z-index:2;max-width:820px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,194,203,.12);border:1px solid rgba(0,194,203,.25);border-radius:50px;padding:6px 18px;font-size:12px;font-weight:600;color:var(--bc-cyan);letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px;animation:fadeInDown .6s ease-out}.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--bc-cyan);animation:pulse-dot 2s infinite}@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,5vw,56px);font-weight:400;color:var(--bc-white);line-height:1.15;margin-bottom:20px;animation:fadeInUp .7s ease-out .1s both}.hero h1 span{background:linear-gradient(135deg,var(--bc-cyan),var(--bc-blue-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero p{font-size:17px;color:rgba(255,255,255,.6);max-width:620px;margin:0 auto 36px;animation:fadeInUp .7s ease-out .25s both}
+.hero-stat-row{display:flex;justify-content:center;gap:48px;animation:fadeInUp .7s ease-out .4s both;flex-wrap:wrap}.hero-stat{text-align:center}.hero-stat .num{font-size:32px;font-weight:800;color:var(--bc-white)}.hero-stat .num em{font-style:normal;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero-stat .lbl{font-size:12px;font-weight:500;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.08em;margin-top:4px}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeInDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+.section{max-width:1140px;margin:0 auto;padding:80px 32px}.section-tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-blue);margin-bottom:12px}.section-tag::before{content:'';width:20px;height:2px;background:linear-gradient(90deg,var(--bc-blue),var(--bc-cyan));border-radius:2px}.section h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,40px);font-weight:400;color:var(--bc-dark);line-height:1.2;margin-bottom:16px}.section .subtitle{font-size:16px;color:var(--bc-gray-600);max-width:680px;margin-bottom:48px}
+.exec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.exec-card{background:var(--bc-white);border-radius:var(--bc-radius);padding:32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s}.exec-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}.exec-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:20px}.exec-icon.blue{background:rgba(0,102,255,.08)}.exec-icon.cyan{background:rgba(0,194,203,.08)}.exec-icon.green{background:rgba(0,200,83,.08)}.exec-card h3{font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:10px}.exec-card p{font-size:14px;color:var(--bc-gray-600)}
+.table-wrap{background:var(--bc-white);border-radius:var(--bc-radius);border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);overflow:hidden}.comp-table{width:100%;border-collapse:collapse}.comp-table thead th{padding:18px 24px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-align:left}.comp-table thead th:first-child{color:var(--bc-gray-400);background:var(--bc-gray-50)}.comp-table thead th:nth-child(2){color:var(--bc-red);background:rgba(255,61,87,.04)}.comp-table thead th:nth-child(3){color:var(--bc-green);background:rgba(0,200,83,.04)}.comp-table tbody td{padding:18px 24px;font-size:14px;border-top:1px solid var(--bc-gray-100);vertical-align:top}.comp-table tbody td:first-child{font-weight:600;color:var(--bc-dark);background:var(--bc-gray-50);width:180px}.comp-table tbody td:nth-child(2){color:var(--bc-gray-600);background:rgba(255,61,87,.015)}.comp-table tbody td:nth-child(3){color:var(--bc-gray-800);background:rgba(0,200,83,.015)}.tag-bad{display:inline-block;background:rgba(255,61,87,.08);color:var(--bc-red);font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-right:4px}.tag-good{display:inline-block;background:rgba(0,200,83,.08);color:var(--bc-green);font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-right:4px}
+.impact-banner{background:linear-gradient(135deg,var(--bc-dark) 0%,#0d1b3e 100%);border-radius:var(--bc-radius);padding:56px 48px;color:var(--bc-white);position:relative;overflow:hidden}.impact-banner::before{content:'';position:absolute;top:-50%;right:-20%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(0,194,203,.1) 0%,transparent 70%)}.impact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;position:relative;z-index:2}.impact-item h4{font-size:13px;font-weight:600;color:var(--bc-cyan);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}.impact-item p{font-size:14px;color:rgba(255,255,255,.65);line-height:1.7}.impact-item .big-num{font-size:44px;font-weight:800;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1;margin-bottom:8px}
+.roi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}.roi-card{background:var(--bc-white);border-radius:var(--bc-radius);padding:32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);text-align:center;transition:transform .3s}.roi-card:hover{transform:translateY(-4px)}.roi-value{font-size:40px;font-weight:800;margin-bottom:4px}.roi-value.blue{color:var(--bc-blue)}.roi-value.cyan{color:var(--bc-cyan)}.roi-value.green{color:var(--bc-green)}.roi-value.orange{color:var(--bc-orange)}.roi-label{font-size:14px;font-weight:600;color:var(--bc-dark);margin-bottom:8px}.roi-desc{font-size:13px;color:var(--bc-gray-400);line-height:1.5}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.case-card{background:var(--bc-white);border-radius:var(--bc-radius);overflow:hidden;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}.case-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}.case-image{width:100%;height:160px;background:linear-gradient(135deg,#1a1f36,#0a2e5c);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.case-image img{width:100%;height:100%;object-fit:cover}.case-body{padding:24px}.case-body h4{font-size:16px;font-weight:700;color:var(--bc-dark);margin-bottom:6px}.case-body .case-sector{font-size:11px;font-weight:600;color:var(--bc-blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}.case-body p{font-size:13px;color:var(--bc-gray-600);line-height:1.6}
+.contact-section{background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);border-radius:var(--bc-radius);padding:48px;display:flex;align-items:center;gap:40px;color:#fff}.contact-avatar{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#fff;flex-shrink:0}.contact-info h3{font-size:22px;font-weight:700;margin-bottom:4px}.contact-role{font-size:14px;color:var(--bc-cyan);font-weight:600;margin-bottom:12px}.contact-details{display:flex;gap:24px;flex-wrap:wrap}.contact-details span{font-size:13px;color:rgba(255,255,255,.6)}.contact-details a{color:rgba(255,255,255,.8);text-decoration:none}.contact-details a:hover{color:var(--bc-cyan)}
+.footer{text-align:center;padding:40px 32px;font-size:12px;color:var(--bc-gray-400)}
+@media(max-width:768px){.nav-links{display:none}.hero{padding:120px 24px 60px}.hero-stat-row{gap:24px}.section{padding:48px 20px}.impact-banner{padding:36px 24px}.comp-table thead th,.comp-table tbody td{padding:12px 14px}.contact-section{flex-direction:column;text-align:center;padding:36px 24px}.contact-details{justify-content:center}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease-out,transform .7s ease-out}.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav"><div class="nav-inner"><div class="nav-logo"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange"/></div><div class="nav-links"><a href="#summary">Summary</a><a href="#heard">What We Heard</a><a href="#comparison">Comparison</a><a href="#impact">Impact</a><a href="#roi">ROI</a><a href="#cases">Case Studies</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Tailored Proposal for W &amp; S Christie Roofing Ltd</div>
+    <h1>Transforming <span>W &amp; S Christie Roofing</span> with BigChange</h1>
+    <p>One platform to replace the spreadsheets, WhatsApp chains and seven folders. Customer management, quoting, scheduling, on-site job completion, invoicing, and chasing payment — nothing falling through the cracks.</p>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><div class="num"><em>+£2k</em></div><div class="lbl">Extra Monthly Revenue (Min.)</div></div>
+      <div class="hero-stat"><div class="num"><em>25 min</em></div><div class="lbl">Saved Every Day</div></div>
+      <div class="hero-stat"><div class="num"><em>7→1</em></div><div class="lbl">Folders → One System</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- EXEC SUMMARY -->
+<section class="section" id="summary">
+  <div class="reveal">
+    <div class="section-tag">Executive Summary</div>
+    <h2>One system. One source of truth. Every process joined up.</h2>
+    <p class="subtitle">Today, Christie Roofing is juggling Excel for pricing, PDFs for quotes, Word docs for edits, photos in separate folders, WhatsApp for job lines, Google Sheets for scheduling, and Sage for chasing invoices. BigChange replaces all of it with one system — so nothing falls through the cracks, nothing gets lost, and the office gets time back to do real work.</p>
+  </div>
+  <div class="exec-grid">
+    <div class="exec-card reveal">
+      <div class="exec-icon blue">🗄️</div>
+      <h3>One Customer Record — Forever</h3>
+      <p>Type an address and their history is there. Previous quotes, photos, job cards, notes, communications — all in one place. No more searching across Excel, PDFs, Word docs and folders to answer a query from two years ago.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div class="exec-icon cyan">📱</div>
+      <h3>Three Teams, One Schedule</h3>
+      <p>Office plans the week ahead, all three teams see their full schedule on the app — not just today's job. No more photographing 5-page job lines and sending them one-by-one on WhatsApp. One drag-and-drop in the office, everything lands on the right team's device instantly.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div class="exec-icon green">💷</div>
+      <h3>Get Paid Faster — With Zero Admin</h3>
+      <p>Automated invoice reminders so the office isn't manually chasing every invoice through Sage. Stripe payment links in every invoice email — customers pay in one click. Optional QR payments on-site where appropriate. Faster cash flow, no extra work for the team.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE HEARD -->
+<section class="section" id="heard">
+  <div class="reveal">
+    <div class="section-tag">What We Heard</div>
+    <h2>The pain points raised on the call — and how BigChange solves each one</h2>
+    <p class="subtitle">Direct feedback from our conversation, paired with how BigChange addresses each point.</p>
+  </div>
+  <div style="display:grid;gap:20px;" class="reveal">
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"Whenever somebody queries something from maybe two years ago — which happens quite a bit — I need to go back and find all of that, going between all the different sheets to figure out what I need to reply back."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Every customer has one record with complete history — previous quotes, invoices, photos, job cards, notes, communications. Search by name, address, job reference, date. The answer to a two-year-old query takes seconds, not minutes.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"Job lines can be 5, 8, 10 pages long. I'm taking a photo of every single page, sending them individually on WhatsApp to three teams. Five jobs × three teams = 25 minutes just scheduling one day."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Drag-and-drop scheduling sends full job details straight to each team's device — no photos, no WhatsApp, nothing to misread. Office plans the week, teams see it on their app. 25 minutes a day back in your pocket.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"I'm too busy working on one thing, and the guys are like 'can you get the job in for tomorrow?' and I'm scrambling. I'd just like the guys to be able to see their jobs and plan it themselves."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Teams see their full week in the JobWatch app — today, tomorrow, the whole week planned out by the office. Group jobs for multi-day work so a 10-day overhaul is one entry, not ten copy-pastes. No more scrambling when roofers ask what's next — they already know.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"Five-day payment terms, but people don't pay on time. I'm chasing manually — going into Sage, printing, saving the reminder, emailing on it after. Then when invoicing, I'm chasing the roofers about every single job."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Automated reminders sent on whatever schedule you choose — completely hands-off. Stripe payment links so customers pay in one click. Job cards come back instantly from the app with signatures and photos — no more chasing roofers for details to invoice.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"With all the cowboys out there, we want to be official — invoice by email, never ask for payment at the door. Some customers still go to the bank to pay. A secure payment link would be handier for them."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Secure Stripe payment links embedded in every invoice email — branded to Christie Roofing. Customers click, pay, done. For on-site jobs where it's appropriate, roofers can take payment via QR code on the tablet before leaving site. Choose when and where to offer each option.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"Photos are definitely one thing for us — they don't always take them. We then have customers asking and we need to send guys back out to take them."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Mandatory photo capture on the app — teams can't finish a job until before/after photos are taken. Every photo time, date and GPS-stamped automatically. Annotatable with a finger. No more sending teams back for photos they forgot.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"I've got no time to be sending RAMS for 5 jobs in a day."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Risk assessments happen on the app — roofers complete a dynamic RAMS on-site before they can start the job. Signed off, timestamped, stored against the job automatically. The office doesn't have to produce or send anything. Compliance protected without adding any admin time.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"There's a lot of back and forth — people speak to the men on-site, come back with 50 other things on their mind, and the detail gets lost between the team and the office."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Notes against every customer, job and vehicle — tagged with @mentions that trigger email notifications. Information captured in the moment, visible instantly to the right person. No more forgotten conversations. Full audit trail of everything.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"I have to phone the guys up — I use the tracker to see if they're at the job — but we've had customers say they haven't turned up. Then I phone them, and they're like 'oh, I'm just having my lunch.'"</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Real-time job status visible in the office — grey (scheduled), green (on route), purple (in progress), green-thumb (complete). You see exactly what's happening without phoning. Customer ETA alerts sent automatically — no more "where are they?" calls to the office.</p></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="section" id="comparison">
+  <div class="reveal">
+    <div class="section-tag">Key Benefits</div>
+    <h2>Today vs. with BigChange</h2>
+    <p class="subtitle">A side-by-side view of the daily reality at Christie Roofing now, and what it looks like running on BigChange.</p>
+  </div>
+  <div class="table-wrap reveal">
+    <table class="comp-table">
+      <thead><tr><th>Category</th><th>⚠️ Today</th><th>✅ With BigChange</th></tr></thead>
+      <tbody>
+        <tr><td>Customer Records</td><td><span class="tag-bad">7 Locations</span> Excel for pricing, PDF for quotes, Word for edits, photos in separate folders, voices in other folders. New spreadsheet row for every enquiry — even existing customers</td><td><span class="tag-good">One Record</span> All history on one customer record. Search by address, name or job reference. No duplicate entries. Two-year-old queries answered in seconds</td></tr>
+        <tr><td>Job Scheduling</td><td><span class="tag-bad">Google Sheets</span> Copy-paste address, time and subcontractors into every day box. 10-day job = 10 copy-pastes. Teams can't see ahead, office constantly scrambling</td><td><span class="tag-good">Air Traffic Control</span> Drag-and-drop scheduling from the office. Group jobs for multi-day work. Teams see their full week ahead on the app</td></tr>
+        <tr><td>Sending Jobs Out</td><td><span class="tag-bad">WhatsApp Photos</span> 5–10 page job lines photographed page-by-page, sent individually to each team. ~25 minutes daily scheduling alone</td><td><span class="tag-good">Direct to Device</span> Full job details pushed straight to each team's app. Address, subcontractors, RAMS, worksheets — everything, instantly</td></tr>
+        <tr><td>Risk Assessments</td><td><span class="tag-bad">Time-Pressured</span> RAMS don't always get sent out for every job — the office doesn't have the time to produce them for 5 jobs a day</td><td><span class="tag-good">Built In</span> Roofers complete dynamic RAMS on the app before they can start the job. Signed, timestamped, stored automatically. Office does nothing — compliance gap closed</td></tr>
+        <tr><td>Photo Evidence</td><td><span class="tag-bad">Forgotten</span> Teams don't always take photos. Sending them back to site costs time and money</td><td><span class="tag-good">Mandatory</span> App forces before/after photos. GPS, time, date stamped. Annotatable. Can't close the job without them</td></tr>
+        <tr><td>Invoice Chasing</td><td><span class="tag-bad">Sage Manual</span> Print, save, attach reminder, email. Chase roofers for job details first. Chase customers second. 5-day terms slipping to weeks</td><td><span class="tag-good">Automated</span> Reminders sent automatically on whatever schedule you choose. Payment links and on-site QR payments via Stripe. You get paid faster with zero admin</td></tr>
+        <tr><td>Internal Comms</td><td><span class="tag-bad">WhatsApp & Phone</span> Information lives in text threads, phone calls and people's heads. Easy for context to get missed between office and site</td><td><span class="tag-good">Tagged Notes</span> Notes on every customer, job and vehicle. @mention sends email notification. Full audit trail of every communication</td></tr>
+        <tr><td>Customer Comms</td><td><span class="tag-bad">Manual</span> Quote emails copy-pasted from templates. No arrival notifications — customers calling to ask where teams are</td><td><span class="tag-good">Automated</span> Quote acceptance links, booking confirmations, "on route" emails, review requests to Trust the Trader — all from your email domain</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section" id="impact">
+  <div class="reveal">
+    <div class="section-tag">Transformation Impact</div>
+    <h2>What changes day-to-day at Christie Roofing</h2>
+    <p class="subtitle">Not theoretical benefits — real changes for your team, your customers, and your bottom line.</p>
+  </div>
+  <div class="impact-banner reveal">
+    <div class="impact-grid">
+      <div class="impact-item"><div class="big-num">25 min</div><h4>Saved Every Day</h4><p>No more photographing 5-page job lines and sending them one-by-one on WhatsApp. That's over 100 hours a year of office time back for higher-value work.</p></div>
+      <div class="impact-item"><div class="big-num">Auto</div><h4>Invoice Follow-Ups</h4><p>Christie Roofing operates on 5-day payment terms — but customers don't always pay on time. BigChange sends automated follow-up emails if an invoice hasn't been paid after a chosen number of days. The office stops chasing manually, and customers still get a professional nudge.</p></div>
+      <div class="impact-item"><div class="big-num">100%</div><h4>Photo Evidence</h4><p>No more sending roofers back for photos they forgot. No more "they said they weren't there" disputes. Every job, evidenced.</p></div>
+      <div class="impact-item"><div class="big-num">3+1</div><h4>Teams + Estimator Connected</h4><p>Three teams + estimator + four office users, all on one platform. Real-time visibility of every job, every vehicle, every customer — without needing to phone anyone.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROI -->
+<section class="section" id="roi">
+  <div class="reveal">
+    <div class="section-tag">The Money Side</div>
+    <h2>BigChange doesn't cost you — it pays you</h2>
+    <p class="subtitle">Every pound BigChange costs is returned several times over through extra revenue, time saved, and faster cash flow.</p>
+  </div>
+  <div class="roi-grid">
+    <div class="roi-card reveal"><div class="roi-value blue">£0</div><div class="roi-label">Sage Integration</div><div class="roi-desc">Normally £125/month. Included free when you sign up before end of May. Two-way sync with Sage — mark as paid in one, it reflects in the other</div></div>
+    <div class="roi-card reveal"><div class="roi-value cyan">+£2,000</div><div class="roi-label">Extra Revenue Per Month (Min.)</div><div class="roi-desc">Just one extra quote converted per month — through automated follow-ups that Christie Roofing doesn't have time to do manually today — brings in £2,000+ in revenue. Every month. That alone covers the cost of BigChange with profit to spare</div></div>
+    <div class="roi-card reveal"><div class="roi-value green">1 Click</div><div class="roi-label">Address Lookup</div><div class="roi-desc">You flagged this yourself — the map pulling up as you type saves time on every single call. More calls answered = more enquiries converted</div></div>
+    <div class="roi-card reveal"><div class="roi-value orange">Free</div><div class="roi-label">Back Office User</div><div class="roi-desc">Sue's part-time license included free. Fair pricing — you only pay for full-time access. No surprises, no upsell later</div></div>
+  </div>
+
+  <!-- Quote follow-up deep dive -->
+  <div style="margin-top:40px;background:var(--bc-white);border-radius:var(--bc-radius);padding:40px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center;" class="reveal">
+    <div>
+      <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-cyan);margin-bottom:12px;">The Number That Matters</div>
+      <div style="font-family:'DM Serif Display',serif;font-size:56px;line-height:1;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px;">+£2,000</div>
+      <div style="font-size:14px;font-weight:600;color:var(--bc-gray-800);">Extra revenue per month. Minimum.</div>
+    </div>
+    <div>
+      <h3 style="font-size:20px;font-weight:700;color:var(--bc-dark);margin-bottom:12px;">One feature that pays for BigChange several times over</h3>
+      <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.7;margin-bottom:14px;">Right now, quotes go out and sit. No-one's got time to chase them manually. BigChange sends automated follow-ups on whatever schedule Christie Roofing chooses — completely hands-off, with your branding, from your email address.</p>
+      <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.7;"><strong style="color:var(--bc-dark);">Just one extra quote won per month brings in £2,000+ in extra revenue — as a minimum.</strong> That single feature more than covers the monthly cost of BigChange, with room to spare. Before counting any of the other savings on admin time, invoice chasing, scheduling, or cash flow acceleration.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="section" id="cases">
+  <div class="reveal">
+    <div class="section-tag">Roofing Companies Using BigChange</div>
+    <h2>Built for roofing — by roofers who use it</h2>
+    <p class="subtitle">Two UK roofing businesses who've made the same switch Christie Roofing is considering now. Click through to read their stories.</p>
+  </div>
+  <div class="case-grid">
+
+    <a href="https://www.bigchange.com/success-stories/blade-roofing-reaches-new-heights-with-bigchange-software" target="_blank" rel="noopener" class="case-card reveal" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/66fffeeabf7081f7f3d94c10_66696b2f5d097c148e789592_65aec097243e860297575676_65a154c43a6486adba340760_Blade_sep_4674a%25252520main.jpeg" alt="Blade Roofing" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Roofing · Bradford, West Yorkshire</div>
+        <h4>Blade Roofing reaches new heights</h4>
+        <p>Nationwide roofing company trusted by FTSE 100 clients. Moved from email and paper-based forms to a completely paperless operation — real-time tracking, mobile workforce app, and quote conversion analytics.</p>
+        <div style="display:flex;gap:16px;margin-top:16px;padding-top:16px;border-top:1px solid var(--bc-gray-100);">
+          <div><div style="font-size:18px;font-weight:800;color:var(--bc-green);">80%</div><div style="font-size:10px;color:var(--bc-gray-400);text-transform:uppercase;letter-spacing:.05em;">Less paper</div></div>
+          <div><div style="font-size:18px;font-weight:800;color:var(--bc-blue);">75%</div><div style="font-size:10px;color:var(--bc-gray-400);text-transform:uppercase;letter-spacing:.05em;">Business growth</div></div>
+          <div><div style="font-size:18px;font-weight:800;color:var(--bc-cyan);">40 hrs</div><div style="font-size:10px;color:var(--bc-gray-400);text-transform:uppercase;letter-spacing:.05em;">Admin saved monthly</div></div>
+        </div>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Read case study →</div>
+      </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=lGeD_45cimM" target="_blank" rel="noopener" class="case-card reveal" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;position:relative;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/67da907891732db96c1bc88f_Sherwoods.jpeg" alt="Sherwoods" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25);transition:background .2s;">
+          <div style="width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,.3);">
+            <div style="width:0;height:0;border-left:18px solid var(--bc-dark);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px;"></div>
+          </div>
+        </div>
+        <div style="position:absolute;top:12px;right:12px;background:rgba(255,0,0,.9);color:#fff;padding:3px 10px;border-radius:4px;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;">▶ Watch on YouTube</div>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Roofing & Building Services · South West UK</div>
+        <h4>Sherwoods: roof to drains, one system</h4>
+        <p>Family-owned business covering roofing, electrical, plumbing, drainage, HVAC and more. Team of 50 using BigChange's mobile app 100% of the time for timesheets, jobsheets, signatures and certification — all stored with photographic evidence.</p>
+        <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--bc-gray-100);font-size:12px;color:var(--bc-gray-600);line-height:1.6;font-style:italic;">"We write our own workflows and customise it for everything we do. It's flexible and allows us to grow without being burdened by IT capability."</div>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Watch their story →</div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- CONTACT / NEXT STEPS -->
+<section class="section" id="contact">
+  <div class="reveal">
+    <div class="section-tag">Your Account Team</div>
+    <h2>What happens next</h2>
+    <p class="subtitle">This proposal gives a full picture of what BigChange does for Christie Roofing. The final step is a walkthrough so Ian can see it in action before any commercial conversation.</p>
+  </div>
+
+  <div style="margin-bottom:40px;" class="reveal">
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:40px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);position:relative;overflow:hidden;max-width:720px;margin:0 auto;">
+      <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,var(--bc-blue),var(--bc-cyan));border-radius:4px 0 0 4px;"></div>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+        <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));color:white;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;">→</div>
+        <span style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bc-blue);">Next Step</span>
+      </div>
+      <h3 style="font-size:20px;font-weight:700;color:var(--bc-dark);margin-bottom:12px;">A tailored demo for Ian</h3>
+      <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;">A one-hour walkthrough focused on the parts that matter most: the single customer record, the scheduling board, real-time job visibility, and the quote follow-up feature that more than pays for the platform. That puts the commercials conversation on solid ground — a clear view of the value first, the price second.</p>
+    </div>
+  </div>
+
+  <div class="contact-section reveal">
+    <div class="contact-avatar">MF</div>
+    <div class="contact-info">
+      <h3>Matthew Fryer</h3>
+      <div class="contact-role">Account Executive — BigChange</div>
+      <div class="contact-details">
+        <span>📧 <a href="mailto:matthew.fryer@bigchange.com">matthew.fryer@bigchange.com</a></span>
+        <span>📞 <a href="tel:+447951081056">07951 081 056</a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="footer"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange" style="height:24px;opacity:.4;margin-bottom:12px;"/><br>This proposal was prepared exclusively for W &amp; S Christie Roofing Ltd. Confidential.</div>
+
+<script>
+const observer=new IntersectionObserver(e=>{e.forEach((e,i)=>{e.isIntersecting&&(setTimeout(()=>e.target.classList.add('visible'),i*80),observer.unobserve(e.target))})},{threshold:.15});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>20)});
+</script>
+</body>
+</html>
